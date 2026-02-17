@@ -1,0 +1,31 @@
+# Secrets
+service-account.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.env/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# dbt artifacts
+**/target/
+**/logs/
+**/dbt_packages/
+**/partial_parse.msgpack
+
+# Data (optional; keep repo small)
+data/

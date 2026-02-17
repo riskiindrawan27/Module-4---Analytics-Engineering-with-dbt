@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: taxi_data
+    database: indra-gcp-lab
+    schema: zoomcamphw4
+    tables:
+      - name: green_tripdata_external
+      - name: yellow_tripdata_external
+      - name: fhv_tripdata_external

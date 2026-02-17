@@ -1,0 +1,12 @@
+taxi_rides_ny:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      project: indra-gcp-lab
+      dataset: zoomcamphw4
+      keyfile: C:\\Users\\indra\\OneDrive\\Desktop\\python\\data-engineering-zoomcamp\\dezoomcamp-hw4\\service-account.json
+      threads: 4
+      timeout_seconds: 300
+      location: US
